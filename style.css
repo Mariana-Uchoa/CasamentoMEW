@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f8f8f4}
+
+header{text-align:center;padding:20px}
+h1{color:darkblue}
+
+.carrossel{position:relative;height:280px;overflow:hidden}
+.slide{position:absolute;width:100%;height:100%;left:100%;transition:.6s}
+.slide.active{left:0}
+.slide img{width:100%;height:100%;object-fit:cover}
+
+.texto-banner{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.4);color:white;padding:10px;border-radius:10px}
+
+.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.4);color:white;border:none;padding:10px;cursor:pointer}
+.prev{left:10px}
+.next{right:10px}
+
+.dots{position:absolute;bottom:10px;width:100%;text-align:center}
+.dots span{display:inline-block;width:10px;height:10px;background:#bbb;border-radius:50%;margin:3px;cursor:pointer}
+.dots span.active{background:darkblue}
+
+.container-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:30px}
+.card{width:250px;background:white;border-radius:10px;overflow:hidden;text-align:center}
+.card img{width:100%;height:200px;object-fit:cover}
+.card h3{padding:10px;color:darkblue}
+
+.tabela{width:90%;margin:auto;border-collapse:collapse;background:white}
+.tabela th,.tabela td{border:1px solid #ccc;padding:10px;text-align:center}
+.tabela th{background:darkblue;color:white}
+
+.link-instagram{text-align:center;margin:20px}
+footer{background:darkblue;color:white;text-align:center;padding:20px}
